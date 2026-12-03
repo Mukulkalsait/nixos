@@ -1,8 +1,8 @@
 {
   description = "Mukul's NixOS with Hyprland and Home Manager";
-  # IMP:FLAKES: nix flake update nixpkgs
+  # IMP:FLAKES: nix flake update 
   # - High usage
-  #   home-manager zen-browser ghostty hyprland hyprland-plugins fenix
+  #   nixpkgs home-manager zen-browser ghostty hyprland hyprland-plugins fenix
   # - low usage
   #   nur noctalia microvm nixpkgs-terraform wifitui
 
