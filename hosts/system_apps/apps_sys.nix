@@ -50,7 +50,8 @@
     starship # D.Prompt UI zsh prompt costumise.
     btop # Task manager.
     htop # Most imp.
-    nvtopPackages.nvidia # GPU monitoring TUI
+    nvtop # GPU monitoring TUI
+    # nvtopPackages.nvidia # R: REPLACED
 
     # FUN_2: APPS |>
     mangohud # fps overlay
