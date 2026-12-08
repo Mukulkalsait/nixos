@@ -19,18 +19,54 @@
       "a6e3a1" # green
       "f9e2af" # yellow
       "89b4fa" # blue
-      "cba6f7" # magenta
+      "ff8d00" # magenta
       "94e2d5" # cyan
       "bac2de" # white
       "45475a" # bright black
-      "f38ba8" # bright red
-      "a6e3a1" # bright green
-      "f9e2af" # bright yellow
-      "89b4fa" # bright blue
-      "cba6f7" # bright magenta
-      "94e2d5" # bright cyan
+      "ff0000" # bright red
+      "35ff00" # bright green
+      "ffff00" # bright yellow
+      "2166d4" # bright blue
+      "961aff" # bright magenta
+      "06e2d5" # bright cyan
       "ffffff" # bright white
     ];
   };
 
 }
+
+
+# "#1e1e2e" # base
+# "#f38ba8" # red
+# "#a6e3a1" # green
+# "#f9e2af" # yellow
+# "#89b4fa" # blue
+# "#ff8d00" # magenta
+# "#94e2d5" # cyan
+# "#bac2de" # white
+# "#45475a" # bright black
+# "#ff0000" # bright red
+# "#35ff00" # bright green
+# "#ffff00" # bright yellow
+# "#2166d4" # bright blue
+# "#961aff" # bright magenta
+# "#06e2d5" # bright cyan
+# "#ffffff" # bright white
+
+#  Orignals
+# "1e1e2e" # base
+# "f38ba8" # red
+# "a6e3a1" # green
+# "f9e2af" # yellow
+# "89b4fa" # blue
+# "cba6f7" # magenta
+# "94e2d5" # cyan
+# "bac2de" # white
+# "45475a" # bright black
+# "f38ba8" # bright red
+# "a6e3a1" # bright green
+# "f9e2af" # bright yellow
+# "89b4fa" # bright blue
+# "cba6f7" # bright magenta
+# "94e2d5" # bright cyan
+# "ffffff" # bright white

@@ -80,13 +80,31 @@ use_setsid = false
 # action = "bright-blue"
 # button = "bright-red"
 
-border = "#ffffff"
+border = "white"
 text = "cyna"
-time = "#35ff00"
-container = "#410032"
-title = "#ff0000"
-greet = "yellow"
-prompt = "magenta"
-input = "#ffff00"
-action = "bright-blue"
-button = "bright-red"
+time = "bright-green"
+container = "bright-white"
+title = "bright-red"
+greet = "magenta"
+prompt = "blue"
+input = "bright-yellow"
+action = "blue"
+button = "red"
+
+
+# "#1e1e2e" # base
+# "#f38ba8" # red
+# "#a6e3a1" # green
+# "#f9e2af" # yellow
+# "#89b4fa" # blue
+# "#ff8d00" # magenta
+# "#94e2d5" # cyan
+# "#bac2de" # white
+# "#45475a" # bright black
+# "#ff0000" # bright red
+# "#35ff00" # bright green
+# "#ffff00" # bright yellow
+# "#2166d4" # bright blue
+# "#961aff" # bright magenta
+# "#06e2d5" # bright cyan
+# "#ffffff" # bright white
