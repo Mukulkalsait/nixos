@@ -3,7 +3,7 @@ show_time = true
 title = "PredatorNix"
 greeting = " Engineered to Extream || Build to break Human Interaction Limits || LIMITS:None "
 align_greeting = "center"
-issue = true
+issue = false
 
 [layout]
 width = 100
@@ -83,7 +83,7 @@ use_setsid = false
 border = "bright-red"
 text = "cyna"
 time = "bright-green"
-container = "base"
+container = "bright-black"
 title = "green"
 greet = "magenta"
 prompt = "bright-cyna"
