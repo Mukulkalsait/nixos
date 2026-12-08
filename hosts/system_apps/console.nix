@@ -14,7 +14,7 @@
     packages = with pkgs; [ terminus_font ];
     colors = [
       # Define 16 colors for better TTY experience
-      "1e1e2e" # base
+      "1e0f2e" # base
       "f38ba8" # red
       "a6e3a1" # green
       "f9e2af" # yellow
@@ -22,7 +22,7 @@
       "ff8d00" # magenta
       "94e2d5" # cyan
       "bac2de" # white
-      "45475a" # bright black
+      "2f3b4a" # bright black
       "ff0000" # bright red
       "35ff00" # bright green
       "ffff00" # bright yellow
@@ -36,7 +36,7 @@
 }
 
 
-# "#1e1e2e" # base
+# "#1e0f2e" # base
 # "#f38ba8" # red
 # "#a6e3a1" # green
 # "#f9e2af" # yellow
@@ -44,7 +44,7 @@
 # "#ff8d00" # magenta
 # "#94e2d5" # cyan
 # "#bac2de" # white
-# "#45475a" # bright black
+# "#2f3b4a" # bright black
 # "#ff0000" # bright red
 # "#35ff00" # bright green
 # "#ffff00" # bright yellow
