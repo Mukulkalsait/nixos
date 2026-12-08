@@ -3,12 +3,12 @@ show_time = true
 title = "PredatorNix"
 greeting = " Engineered to Extream || Build to break Human Interaction Limits || LIMITS:None "
 align_greeting = "center"
-issue = false
+issue = true
 
 [layout]
-width = 120
+width = 100
 window_padding = 0
-container_padding = 3
+container_padding = 2
 prompt_padding = 0
 
 [layout.widgets]
@@ -51,8 +51,8 @@ bottom_color = "#FFFFFF"
 
 [background.matrix]
 head_color = "bright-yellow"
-bright_color = "bright-blue"
-dim_color = "bright-green"
+bright_color = "bright-green"
+dim_color = "bright-blue"
 min_length = 6
 max_length = 18
 min_speed = 0.30     # rows per frame
@@ -80,16 +80,16 @@ use_setsid = false
 # action = "bright-blue"
 # button = "bright-red"
 
-border = "white"
+border = "bright-red"
 text = "cyna"
 time = "bright-green"
-container = "bright-black"
-title = "bright-red"
+container = "base"
+title = "green"
 greet = "magenta"
-prompt = "blue"
-input = "bright-yellow"
-action = "blue"
-button = "red"
+prompt = "bright-cyna"
+input = "bright-cyna"
+action = "bright-blue"
+button = "blue"
 
 
 # "#1e0f2e" # base
