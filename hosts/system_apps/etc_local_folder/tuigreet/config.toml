@@ -6,10 +6,10 @@ align_greeting = "center"
 issue = false
 
 [layout]
-width = 120
+width = 100
 window_padding = 0
-container_padding = 0
-prompt_padding = 0
+container_padding = 3
+prompt_padding = 2
 
 [layout.widgets]
 time_position = "top"      # "top", "bottom", "default", "hidden"
@@ -56,7 +56,7 @@ dim_color = "#006622"
 min_length = 6
 max_length = 18
 min_speed = 0.30     # rows per frame
-max_speed = 1.10
+max_speed = 0.80
 mutate_chance = 0.02 # per-cell glyph shimmer probability
 
 [session]
@@ -70,7 +70,7 @@ use_setsid = false
 
 [theme]
 border = "white"
-text = "green"
+# text = "green"
 time = "blue"
 container = "black"
 title = "cyan"
