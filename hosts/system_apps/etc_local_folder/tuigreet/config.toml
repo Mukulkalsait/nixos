@@ -7,9 +7,9 @@ issue = false
 
 [layout]
 width = 60
-window_padding = 2
-container_padding = 1
-prompt_padding = 1
+window_padding = 0
+container_padding = 0
+prompt_padding = 0
 
 [layout.widgets]
 time_position = "top"      # "top", "bottom", "default", "hidden"
@@ -36,11 +36,11 @@ characters = "*"
 command = 2     # F2
 sessions = 3    # F3
 background = 4  # F4
-power = 12      # F12
+power = 5      # F5
 
 [background]
 kind = "matrix"      # "doom", "matrix", or "none" to disable
-fps = 60
+fps = 30
 
 [background.doom]
 height = 6           # 1-9, taller flames at higher values
