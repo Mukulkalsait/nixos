@@ -10,6 +10,7 @@
     ./root_zsh.nix
     ./user.nix
     ./console.nix
+    ./config_etc.nix
     ./greetd.nix
 
     # Y: While booting
