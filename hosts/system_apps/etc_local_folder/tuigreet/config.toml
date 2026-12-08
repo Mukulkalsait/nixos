@@ -6,7 +6,7 @@ align_greeting = "center"
 issue = false
 
 [layout]
-width = 60
+width = 120
 window_padding = 0
 container_padding = 0
 prompt_padding = 0

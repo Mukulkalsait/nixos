@@ -156,7 +156,7 @@
     enable = true;
     alsa.enable = true;
     pulse.enable = true;
-    jack.enable = true;
+    # jack.enable = true; # R: DEPRECIATED
   };
   security.pam.loginLimits = [
     { domain = "@audio"; item = "memlock"; type = "-"; value = "unlimited"; }
