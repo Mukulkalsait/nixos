@@ -80,17 +80,19 @@ use_setsid = false
 # action = "bright-blue"
 # button = "bright-red"
 
-border = "bright-red"
 text = "cyna"
 time = "bright-green"
+
+border = "bright-red"
 container = "bright-black"
+
 title = "green"
 greet = "magenta"
 prompt = "bright-cyna"
-input = "bright-cyna"
+input = "bright-red"
+
 action = "bright-blue"
 button = "blue"
-
 
 # "#1e0f2e" # base
 # "#ff591f" # red
