@@ -19,4 +19,3 @@
   ];
 }
 
-# command = "${pkgs.tuigreet}/bin/tuigreet --time --asterisks --remember --theme 'border=magenta;text=cyan;prompt=green;time=red;action=blue;button=yellow;container=black;input=red' --cmd ${config.programs.hyprland.package}/bin/Hyprland --background matrix";

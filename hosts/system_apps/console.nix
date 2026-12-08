@@ -15,10 +15,10 @@
     colors = [
       # Define 16 colors for better TTY experience
       "1e0f2e" # base
-      "f38ba8" # red
-      "a6e3a1" # green
-      "f9e2af" # yellow
-      "89b4fa" # blue
+      "ff591f" # red
+      "aae360" # green
+      "f4e267" # yellow
+      "ff69fa" # blue
       "ff8d00" # magenta
       "94e2d5" # cyan
       "bac2de" # white
@@ -34,20 +34,18 @@
   };
 
 }
-
-
 # "#1e0f2e" # base
-# "#f38ba8" # red
-# "#a6e3a1" # green
-# "#f9e2af" # yellow
-# "#89b4fa" # blue
-# "#ff8d00" # magenta
-# "#94e2d5" # cyan
-# "#bac2de" # white
-# "#2f3b4a" # bright black
-# "#ff0000" # bright red
-# "#35ff00" # bright green
-# "#ffff00" # bright yellow
+# "  #ff591f" # red
+# "#aae360" # green
+# "#f4e267" # yellow
+# "  #ff69fa" # blue
+# "  #ff8d00" # magenta
+# "  #94e2d5" # cyan
+# "  #bac2de" # white
+# "  #2f3b4a" # bright black
+# "  #ff0000" # bright red
+# "  #35ff00" # bright green
+# "  #ffff00" # bright yellow
 # "#2166d4" # bright blue
 # "#961aff" # bright magenta
 # "#06e2d5" # bright cyan

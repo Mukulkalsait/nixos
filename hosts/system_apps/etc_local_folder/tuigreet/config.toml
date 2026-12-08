@@ -1,6 +1,6 @@
 [display]
 show_time = true
-title = "-| Authenticate: PredatorNix |-"
+title = "PredatorNix"
 greeting = " Engineered to Extream || Build to break Human Interaction Limits || LIMITS:None "
 align_greeting = "center"
 issue = false
@@ -8,8 +8,8 @@ issue = false
 [layout]
 width = 120
 window_padding = 0
-container_padding = 1
-prompt_padding = 1
+container_padding = 3
+prompt_padding = 0
 
 [layout.widgets]
 time_position = "top"      # "top", "bottom", "default", "hidden"
@@ -50,9 +50,9 @@ middle_color = "#C78F17"
 bottom_color = "#FFFFFF"
 
 [background.matrix]
-head_color = "#d22420"
-bright_color = "#33FF66"
-dim_color = "#2166d4"
+head_color = "bright-yellow"
+bright_color = "bright-blue"
+dim_color = "bright-green"
 min_length = 6
 max_length = 18
 min_speed = 0.30     # rows per frame
@@ -93,10 +93,10 @@ button = "red"
 
 
 # "#1e0f2e" # base
-# "#f38ba8" # red
-# "#a6e3a1" # green
-# "#f9e2af" # yellow
-# "#89b4fa" # blue
+# "#ff591f" # red
+# "#aae360" # green
+# "#f4e267" # yellow
+# "#ff69fa" # blue
 # "#ff8d00" # magenta
 # "#94e2d5" # cyan
 # "#bac2de" # white
