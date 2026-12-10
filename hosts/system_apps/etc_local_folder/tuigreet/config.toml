@@ -40,7 +40,7 @@ power = 5      # F5
 
 [background]
 kind = "matrix"      # "doom", "matrix", or "none" to disable
-fps = 60
+fps = 165
 
 [background.doom]
 height = 6           # 1-9, taller flames at higher values
