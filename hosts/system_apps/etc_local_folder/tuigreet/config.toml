@@ -40,7 +40,7 @@ power = 5      # F5
 
 [background]
 kind = "matrix"      # "doom", "matrix", or "none" to disable
-fps = 165
+fps = 80
 
 [background.doom]
 height = 6           # 1-9, taller flames at higher values
@@ -50,9 +50,9 @@ middle_color = "#C78F17"
 bottom_color = "#FFFFFF"
 
 [background.matrix]
-head_color = "bright-yellow"
-bright_color = "bright-green"
-dim_color = "bright-blue"
+head_color = "#ffff00"
+bright_color = "#35ff00"
+dim_color = "#2166d4"
 min_length = 6
 max_length = 18
 min_speed = 0.30     # rows per frame

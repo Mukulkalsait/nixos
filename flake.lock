@@ -188,11 +188,11 @@
         "zon2nix": "zon2nix"
       },
       "locked": {
-        "lastModified": 1796847275,
-        "narHash": "sha256-eHVsTj3+zuA3ZNiR9pySrFonhmLanejxnXczpXmNax8=",
+        "lastModified": 1796932325,
+        "narHash": "sha256-hRDIEARWdJJ46XNc8NIYT7jVFsB8dL/Vsye8zNywfoc=",
         "owner": "ghostty-org",
         "repo": "ghostty",
-        "rev": "b485449e407dfbbb787d0cf993beffd7897bae75",
+        "rev": "58deb5fb92503433c9da25047f9e7932b0ef1a2c",
         "type": "github"
       },
       "original": {
@@ -383,11 +383,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796846408,
-        "narHash": "sha256-QBJVshC2z9Q6GpUrt8FfSDA9ypU/42FJy6lPAwDLETQ=",
+        "lastModified": 1796925335,
+        "narHash": "sha256-SJBOOt+P022HKtbeWTSX7pN84VwQ/gn4+VlVEKMTWYM=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "fca078ad89be1ae58bd02b8d10353223eca8b18c",
+        "rev": "fb363ee40f458a9c922230baa104c5d64adf08fb",
         "type": "github"
       },
       "original": {
@@ -1466,11 +1466,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796849513,
-        "narHash": "sha256-K18ECqw3HX54pr7HeQwskSSW1YwMdxB8uryx4ZdbhTI=",
+        "lastModified": 1796912604,
+        "narHash": "sha256-gynJGCs4lnjbCPnFVV9POZAI87OgrDElg3rI4C6H7zg=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "926655db1ba68b1e9d77350366cdd3897490adba",
+        "rev": "5232fa8576de46590d681a7ade3e4c9140b7b136",
         "type": "github"
       },
       "original": {
