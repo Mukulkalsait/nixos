@@ -47,6 +47,12 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
+    # Bootvine -> live booting 
+    bootvine = {
+      url = "git+https://codeberg.org/wvhulle/bootvine";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # noctalia shell v5 indipendent of queakshiell
     noctalia = {
       url = "github:noctalia-dev/noctalia";
@@ -112,7 +118,7 @@
     ];
   };
 
-  outputs = { self, nixpkgs, home-manager, hyprland, fenix, zen-browser, nur, nixpkgs-terraform, microvm, ... }@inputs:
+  outputs = { self, nixpkgs, home-manager, hyprland, fenix, zen-browser, nur, nixpkgs-terraform, microvm, bootvine, ... }@inputs:
     let
       # Y: VARIALBES =>
       system = "x86_64-linux";
@@ -128,6 +134,7 @@
             user = "mukuldk";
           };
           modules = [
+            bootvine.nixosModules.default # BOOTVINE
             ./hosts/configuration.nix
             {
               nixpkgs.overlays = [

@@ -146,6 +146,8 @@
     IdleActionSec = "30min";
   };
 
+  # BOOTVINE
+  services.bootvine.enable = true;
 
   # Y:  Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true; 
