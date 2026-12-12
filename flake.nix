@@ -1,10 +1,13 @@
 {
   description = "Mukul's NixOS with Hyprland and Home Manager";
-  # IMP:FLAKES: nix flake update 
+  # R: FLAKES: nix flake update 
+  #
   # - High usage
-  #   nixpkgs home-manager zen-browser ghostty hyprland hyprland-plugins fenix
+  #   nixpkgs home-manager zen-browser ghostty hyprland hyprland-plugins fenix 
   # - low usage
-  #   nur noctalia microvm nixpkgs-terraform wifitui
+  #   nur noctalia microvm nixpkgs-terraform 
+  # - individual tools 
+  #   wifitui bootvine diffler
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable"; # Y:  Use unstable for latest packages
@@ -14,24 +17,6 @@
       url = "github:nix-community/NUR";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    # Neovim Nightly
-    # neovim-nightly = {
-    #   url = "github:nix-community/neovim-nightly-overlay";
-    # };
-    # HOME-MANAGER: (*)
-    home-manager = {
-      url = "github:nix-community/home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    # Hyprland & plugins get from here: (*)
-    hyprland.url = "github:hyprwm/Hyprland";
-    hyprland-plugins = {
-      url = "github:hyprwm/Hyprland-plugins";
-      # inputs.hyprland.follows = "hyprland"; # R: turned off because if turned off cachix work i thnik
-    };
-
 
     # Unifide UI fro Hyprland systems
     #
@@ -47,10 +32,22 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
-    # Bootvine -> live booting 
-    bootvine = {
-      url = "git+https://codeberg.org/wvhulle/bootvine";
+    # Neovim Nightly
+    # neovim-nightly = {
+    #   url = "github:nix-community/neovim-nightly-overlay";
+    # };
+
+    # HOME-MANAGER: (*)
+    home-manager = {
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # Hyprland & plugins get from here: (*)
+    hyprland.url = "github:hyprwm/Hyprland";
+    hyprland-plugins = {
+      url = "github:hyprwm/Hyprland-plugins";
+      # inputs.hyprland.follows = "hyprland"; # R: turned off because if turned off cachix work i thnik
     };
 
     # noctalia shell v5 indipendent of queakshiell
@@ -58,7 +55,6 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
 
     # Fenix Rust NixOS style
     fenix = {
@@ -93,6 +89,26 @@
     # wifiTUI:
     wifitui = {
       url = "github:shazow/wifitui";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # sdctl: systemd TUI
+    sdctl = {
+      url = "github:ruiiiijiiiiang/sdctl";
+      inputs.flakelight-rust.inputs.flakelight.inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flakelight-rust.inputs.naersk.inputs.nixpkgs.follows = "nixpkgs";
+      inputs.flakelight-rust.inputs.naersk.inputs.fenix.follows = "fenix";
+    };
+
+    # Diffler: Magit-style Git TUI
+    diffler = {
+      url = "github:matheusfillipe/diffler";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    # Bootvine -> live booting 
+    bootvine = {
+      url = "git+https://codeberg.org/wvhulle/bootvine";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

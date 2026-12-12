@@ -6,7 +6,10 @@
   environment.systemPackages = with pkgs; [
 
     # IMP: System Drivers |>
-    inputs.wifitui.packages.${pkgs.stdenv.hostPlatform.system}.default # FLAKE:
+    inputs.wifitui.packages.${pkgs.stdenv.hostPlatform.system}.default # FLAKE: WIFI TUI
+    inputs.diffler.packages.${pkgs.system}.default # FLAKE: GIT REVIEWER
+    inputs.sdctl.packages.${pkgs.stdenv.hostPlatform.system}.default # FLAKE: Journalctl TUI
+
     bluetuith # tui Bluetooth
     wiremix # another tui for audio:=
     pipewire # Controller for pipewire.

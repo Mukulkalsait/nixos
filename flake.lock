@@ -109,6 +109,26 @@
         "type": "github"
       }
     },
+    "diffler": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797020942,
+        "narHash": "sha256-bLDA12AsloBUa6pxWkbyL9gcRHNJot1/grvhie4efgs=",
+        "owner": "matheusfillipe",
+        "repo": "diffler",
+        "rev": "f52a21a676f776b84bfa5619f1c5dbce98e36f37",
+        "type": "github"
+      },
+      "original": {
+        "owner": "matheusfillipe",
+        "repo": "diffler",
+        "type": "github"
+      }
+    },
     "fenix": {
       "inputs": {
         "nixpkgs": [
@@ -122,6 +142,30 @@
         "owner": "nix-community",
         "repo": "fenix",
         "rev": "952cedfc3f0f01f9936eba83a782de80059efb1f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "fenix",
+        "type": "github"
+      }
+    },
+    "fenix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "sdctl",
+          "flakelight-rust",
+          "naersk",
+          "nixpkgs"
+        ],
+        "rust-analyzer-src": "rust-analyzer-src_2"
+      },
+      "locked": {
+        "lastModified": 1752475459,
+        "narHash": "sha256-z6QEu4ZFuHiqdOPbYss4/Q8B0BFhacR8ts6jO/F/aOU=",
+        "owner": "nix-community",
+        "repo": "fenix",
+        "rev": "bf0d6f70f4c9a9cf8845f992105652173f4b617f",
         "type": "github"
       },
       "original": {
@@ -235,6 +279,43 @@
       "original": {
         "owner": "numtide",
         "repo": "flake-utils",
+        "type": "github"
+      }
+    },
+    "flakelight": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_5"
+      },
+      "locked": {
+        "lastModified": 1778512898,
+        "narHash": "sha256-kwq7PYUbP6jNM/YiDEo21vbzefr93SUe0NbmCJIMFNw=",
+        "owner": "nix-community",
+        "repo": "flakelight",
+        "rev": "f91eac171176dca81cbb0ae64ed75a9143ded8ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "flakelight",
+        "type": "github"
+      }
+    },
+    "flakelight-rust": {
+      "inputs": {
+        "flakelight": "flakelight",
+        "naersk": "naersk"
+      },
+      "locked": {
+        "lastModified": 1778596621,
+        "narHash": "sha256-DN41N5+wodNp0DQkJaGqObtk0QB/a0dn1cxRWjiuTPk=",
+        "owner": "accelbread",
+        "repo": "flakelight-rust",
+        "rev": "284e05e976380c7172b7e18ad611306ce6ca59dd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "accelbread",
+        "repo": "flakelight-rust",
         "type": "github"
       }
     },
@@ -1083,6 +1164,25 @@
         "type": "github"
       }
     },
+    "naersk": {
+      "inputs": {
+        "fenix": "fenix_2",
+        "nixpkgs": "nixpkgs_6"
+      },
+      "locked": {
+        "lastModified": 1778151388,
+        "narHash": "sha256-lldMJPUeouEjO8/7aLuwhcsIw29vVihm2ZALzjiqfec=",
+        "owner": "nix-community",
+        "repo": "naersk",
+        "rev": "efdddff9ff4d8e7d0056d57ec67dac50f75ab8f6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "naersk",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1794495034,
@@ -1199,6 +1299,38 @@
         "type": "github"
       }
     },
+    "nixpkgs_5": {
+      "locked": {
+        "lastModified": 1777954456,
+        "narHash": "sha256-hGdgeU2Nk87RAuZyYjyDjFL6LK7dAZN5RE9+hrDTkDU=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "549bd84d6279f9852cae6225e372cc67fb91a4c1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_6": {
+      "locked": {
+        "lastModified": 1752077645,
+        "narHash": "sha256-HM791ZQtXV93xtCY+ZxG1REzhQenSQO020cu6rHtAPk=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "be9e214982e20b8310878ac2baa063a961c1bdf6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "noctalia": {
       "inputs": {
         "nixpkgs": [
@@ -1288,6 +1420,7 @@
     "root": {
       "inputs": {
         "bootvine": "bootvine",
+        "diffler": "diffler",
         "fenix": "fenix",
         "ghostty": "ghostty",
         "home-manager": "home-manager_2",
@@ -1298,6 +1431,7 @@
         "nixpkgs-terraform": "nixpkgs-terraform",
         "noctalia": "noctalia",
         "nur": "nur",
+        "sdctl": "sdctl",
         "wifitui": "wifitui",
         "zen-browser": "zen-browser"
       }
@@ -1310,6 +1444,23 @@
         "owner": "rust-lang",
         "repo": "rust-analyzer",
         "rev": "d5d259d6769ff484fba5245bc33b06cd5810d527",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rust-lang",
+        "ref": "nightly",
+        "repo": "rust-analyzer",
+        "type": "github"
+      }
+    },
+    "rust-analyzer-src_2": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1752428706,
+        "narHash": "sha256-EJcdxw3aXfP8Ex1Nm3s0awyH9egQvB2Gu+QEnJn2Sfg=",
+        "owner": "rust-lang",
+        "repo": "rust-analyzer",
+        "rev": "591e3b7624be97e4443ea7b5542c191311aa141d",
         "type": "github"
       },
       "original": {
@@ -1337,6 +1488,24 @@
       "original": {
         "owner": "oxalica",
         "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "sdctl": {
+      "inputs": {
+        "flakelight-rust": "flakelight-rust"
+      },
+      "locked": {
+        "lastModified": 1789613211,
+        "narHash": "sha256-Ag1vrXvgcGhFB1EItcp+6Bh0mKq+3Nc+7rfHroMstLo=",
+        "owner": "ruiiiijiiiiang",
+        "repo": "sdctl",
+        "rev": "32e5492b934611e4ff760e47fbb305e984ed38eb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ruiiiijiiiiang",
+        "repo": "sdctl",
         "type": "github"
       }
     },
