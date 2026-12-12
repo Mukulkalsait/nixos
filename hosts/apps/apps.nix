@@ -61,7 +61,7 @@
     mtr # my trace route
     net-tools # Basic network tools.
     netcat # nc
-    # sniffnet # cross platform monitor for Trafic 
+    feroxbuster # website diging tool Y: use 2_git_repos/freroxbuster/common.txt wordlist
     termshark # Wireshark cli
     tcpdump # dumping netowrk data
     python313Packages.onvif-zeep # Onvif protocall (security  cameras) tool
