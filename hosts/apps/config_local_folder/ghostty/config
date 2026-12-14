@@ -4,7 +4,11 @@ font-synthetic-style = true
 bold-is-bright = true
 font-feature = +dlig 
 font-feature = +liga
+
 scrollbar = never
+window-padding-color = extend
+adjust-cell-width = 0
+
 
 command = zsh -ic "fastfetch; exec zsh"
 # ghostty is default fallback if fastfetch kitty did not work so we well not put fastfetch in it
