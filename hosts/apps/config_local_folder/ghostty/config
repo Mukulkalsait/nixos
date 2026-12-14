@@ -4,6 +4,7 @@ font-synthetic-style = true
 bold-is-bright = true
 font-feature = +dlig 
 font-feature = +liga
+scrollbar = never
 
 command = zsh -ic "fastfetch; exec zsh"
 # ghostty is default fallback if fastfetch kitty did not work so we well not put fastfetch in it
