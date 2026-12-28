@@ -38,12 +38,19 @@
     # package = config.boot.kernelPackages.nvidiaPackages.beta; # production beta (most cutting edge ⚡)
 
     modesetting.enable = true;
-    powerManagement.enable = true; # NvidiaPowered + Dynamic Boost Engin
+    powerManagement.enable = true; # NvidiaPowered + Dynamic Boost Engin 
     dynamicBoost.enable = true; # NEW: Explicitly enable Dynamic Boost (this starts nvidia-powerd properly)
-    powerManagement.finegrained = false; # Sometime issues in gaming laptops. => false (but latest might be fixed.)
-    open = false; # Use proprietary for CUDA ()
+
+    # IMP: recent changes
+    # powerManagement.finegrained = false; # Sometime issues in gaming laptops. => false (but latest might be fixed.) 
+    # open = false; # Recommended by NVIDIA for RTX 40-series (Ada Lovelace) + Wayland sync
+    # nvidiaPersistenced = true; # Turned off because breaking GPU.= {basically keep nvidia running} / we are fine without it. -> Turn OFF persistenced on laptops — it conflicts with RTD3 battery transitions
+
+    powerManagement.finegrained = true; # Sometime issues in gaming laptops. => false (but latest might be fixed.)  -> Enable finegrained RTD3 power management (supported natively on RTX 4050 Ada)
+    open = true; # Recommended by NVIDIA for RTX 40-series (Ada Lovelace) + Wayland sync
     nvidiaSettings = true;
-    nvidiaPersistenced = true; #  DX: Turned off because breaking GPU.= {basically keep nvidia running} / we are fine without it.
+    nvidiaPersistenced = false; #  DX: Turned off because breaking GPU.= {basically keep nvidia running} / we are fine without it. -> Turn OFF persistenced on laptops — it conflicts with RTD3 battery transitions
+
     forceFullCompositionPipeline = false;
 
 
@@ -100,6 +107,22 @@
       "/home/mukuldk/.steam/root/compatibilitytools.d";
   };
 
+  # environment.systemPackages = [
+  #   (pkgs.symlinkJoin {
+  #     name = "ghostty-nvidia";
+  #     paths = [ inputs.ghostty.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+  #     nativeBuildInputs = [ pkgs.makeWrapper ];
+  #     postBuild = ''
+  #       wrapProgram $out/bin/ghostty \
+  #         --set __NV_PRIME_RENDER_OFFLOAD 1 \
+  #         --set __NV_PRIME_RENDER_OFFLOAD_PROVIDER NVIDIA-G0 \
+  #         --set __GLX_VENDOR_LIBRARY_NAME nvidia \
+  #         --set __VK_LAYER_NV_optimus NVIDIA_only
+  #     '';
+  #   })
+  # ];
+
+
   # FLAKE: Generated from flakes
   # IMP: Rerndering Ghostty with nvidia for better optimisation on shreaders.
   environment.systemPackages = [
@@ -112,6 +135,7 @@
           --set __NV_PRIME_RENDER_OFFLOAD 1 \
           --set __NV_PRIME_RENDER_OFFLOAD_PROVIDER NVIDIA-G0 \
           --set __GLX_VENDOR_LIBRARY_NAME nvidia \
+          --set __EGL_VENDOR_LIBRARY_FILENAMES /run/opengl-driver/share/glvnd/egl_vendor.d/10_nvidia.json \
           --set __VK_LAYER_NV_optimus NVIDIA_only
       '';
     })
