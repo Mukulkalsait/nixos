@@ -31,6 +31,7 @@
   boot.kernelParams = [
     # "acpi_ec.gpe_debug=1" # Enable Kernal parameters
     "preempt=full" # Enamble PREE_MTP=LOW LETENCY FOR MUSIC PRODUCITON => PREMTP_RT 
+    "i915.enable_psr=0" # for Hyprland running on mesa intel.
 
     # Y: we dont need zswap because we hve zram which is better for persnol systems. so NO ZSWAP
     # "zswap.enabled=1" # z-swap on
