@@ -65,6 +65,7 @@
     termshark # Wireshark cli
     tcpdump # dumping netowrk data
     python313Packages.onvif-zeep # Onvif protocall (security  cameras) tool
+    tor-browser
 
     # G: NIX-Related |>
     zsh-nix-shell # enable zsh in nixshell.
@@ -93,7 +94,7 @@
     # B: Media & essentials |>
     ffmpeg-full # ffmpeg
     ffmpegthumbnailer # tuhmbnel creater
-    mediainfo # media info tool.
+    # mediainfo # media info tool.
     easyeffects # Poweramp EQ enspired Equaliser.
     sxiv # image previewer basic
     pinta # D.Photo editor
